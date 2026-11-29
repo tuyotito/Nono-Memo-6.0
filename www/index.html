@@ -374,6 +374,13 @@ button,.tile,.cd,.sm{-webkit-user-select:none;user-select:none;-webkit-touch-cal
  .tile[data-g] .e{width:72px!important;height:72px!important;font-size:2.4rem!important}
  .b{font-size:1.1rem;padding:10px 12px}
 }
+/* ===== v6 : défilement tactile de la page d'accueil ===== */
+html,body{overflow-x:hidden;overflow-x:clip;overflow-y:visible;height:auto;min-height:100%}
+html{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:auto}
+body{overscroll-behavior-y:auto;touch-action:pan-y pinch-zoom}
+main{height:auto;overflow:visible;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+#a,.gp{overflow:visible;height:auto;touch-action:pan-y pinch-zoom}
+.tile,.tile *{touch-action:pan-y pinch-zoom}
 </style></head>
 <body><main>
 <header><button class="b s" id="bk" hidden>← Retour</button><span id="lg"></span><h1 id="brand">Nono Memo</h1><span id="t" hidden></span><div id="ck" aria-live="off"></div><button class="b s hb" id="mu" aria-label="Musique">🔇</button><button class="b s hb gear" id="gr" aria-label="Réglages" aria-expanded="false">⚙️</button><button class="b s hb" id="off" aria-label="Éteindre l’application" title="Éteindre">⏻</button></header>
